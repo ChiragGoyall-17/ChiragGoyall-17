@@ -1,56 +1,65 @@
 # Hi, I'm Chirag Goyal
 
 > [!TIP]
-> **Full-Stack Web Developer & Data Analyst** based in **Delhi, India** — building scalable web applications and turning data into actionable insights. Explore my repositories on [GitHub](https://github.com/ChiragGoyall-17?tab=repositories).
+> **Software Developer (formerly at NCOG Private Limited) & Data Analyst** based in **Delhi, India**.
+> Feel free to reach out directly at [chiraggoyal985@gmail.com](mailto:chiraggoyal985@gmail.com).
 
-## Dual Expertise Architecture
+---
+
+## Dual Expertise Overview
 
 ```mermaid
-flowchart LR
-    CG["Chirag Goyal<br/>Delhi, India"] --> FS["Full-Stack Web Development"]
-    CG --> DA["Data Analytics"]
-
-    FS --> FE["Frontend: React, Tailwind CSS"]
-    FS --> BE["Backend: Node.js, Express"]
-    FS --> DB["Databases: MongoDB, PostgreSQL"]
-
-    DA --> PY["Programming: Python"]
-    DA --> QU["Querying: SQL"]
-    DA --> BI["BI & Analysis: Excel, Tableau"]
+flowchart TD
+    A["Chirag Goyal<br/>Software Developer (Ex-NCOG Private Limited) & Data Analyst"] --> B["Full-Stack Web Development"]
+    A --> C["Data Analytics"]
+    B --> B1["Frontend: React, Tailwind CSS"]
+    B --> B2["Backend: Node.js, Express"]
+    B --> B3["Databases: MongoDB, PostgreSQL"]
+    C --> C1["Analysis: Python, SQL"]
+    C --> C2["Reporting & BI: Excel, Tableau"]
 ```
 
+---
+
 <details open>
-<summary><strong>Featured Projects</strong> (Click to expand/collapse)</summary>
+<summary><strong>Featured Projects</strong></summary>
 
-- [**portfolio**](https://github.com/ChiragGoyall-17/portfolio) — Personal developer portfolio showcasing projects, skills, and experience.
-- [**QuickAI**](https://github.com/ChiragGoyall-17/QuickAI) — AI-powered web application for smart productivity and automation.
-- [**WandurLust**](https://github.com/ChiragGoyall-17/WandurLust) — Full-stack travel and accommodation discovery platform.
-- [**FoodShare**](https://github.com/ChiragGoyall-17/FoodShare) — Community-driven platform connecting surplus food with people in need.
-- [**code-reviewer**](https://github.com/ChiragGoyall-17/code-reviewer) — Automated code review assistant for cleaner, maintainable code.
-- [**Farm_Creation**](https://github.com/ChiragGoyall-17/Farm_Creation) — Agricultural technology platform supporting modern farming workflows.
-
-</details>
-
-<details>
-<summary><strong>Technical Skills & Tools</strong> (Click to expand)</summary>
-
-### Full-Stack Web Development
-- **Frontend:** React, Tailwind CSS, HTML5, CSS3, JavaScript
-- **Backend:** Node.js, Express
-- **Databases:** MongoDB, PostgreSQL
-
-### Data Analytics
-- **Languages & Querying:** Python, SQL
-- **Visualization & Spreadsheets:** Tableau, Microsoft Excel
+1. **[Retail Sales & Business Performance Analysis](https://github.com/ChiragGoyall-17/retail-sales-business-performance-analysis)** — End-to-end retail sales analytics and interactive business performance dashboard built with Python, SQL, Excel, and Tableau.
+2. **[portfolio](https://github.com/ChiragGoyall-17/portfolio)** — Personal developer portfolio showcasing projects, skills, and experience.
+3. **[QuickAI](https://github.com/ChiragGoyall-17/QuickAI)** — Full-stack AI-powered web application.
+4. **[WandurLust](https://github.com/ChiragGoyall-17/WandurLust)** — Travel and accommodation discovery full-stack web platform.
+5. **[FoodShare](https://github.com/ChiragGoyall-17/FoodShare)** — Community food-sharing web application built to reduce food waste.
+6. **[code-reviewer](https://github.com/ChiragGoyall-17/code-reviewer)** — Automated code review web application.
+7. **[Farm_Creation](https://github.com/ChiragGoyall-17/Farm_Creation)** — Web application for agricultural and farm management.
 
 </details>
 
 <details>
-<summary><strong>Current Focus & Roadmap</strong> (Click to expand)</summary>
+<summary><strong>Experience & Technical Skills</strong></summary>
 
-- [x] Build and ship full-stack applications with React, Node.js, Express, MongoDB, and PostgreSQL
-- [x] Develop end-to-end data analysis workflows using Python, SQL, Excel, and Tableau
-- [ ] Deepen system design, cloud deployment, and scalable backend architecture skills
-- [ ] Expand open-source contributions and interactive analytics dashboards
+### Professional Experience
+- **Software Developer** — *NCOG Private Limited*
+  - Built and maintained full-stack web applications and collaborated on scalable software solutions.
+
+### Technical Skills
+- **Full-Stack Web Development:** React, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL
+- **Data Analytics:** Python, SQL, Excel, Tableau
 
 </details>
+
+<details>
+<summary><strong>Current Focus & Roadmap</strong></summary>
+
+- [x] Build and publish the Retail Sales & Business Performance Analysis dashboard
+- [x] Develop full-stack web applications using React, Node.js, Express, MongoDB, and PostgreSQL
+- [ ] Explore advanced data modeling, predictive analytics, and cloud deployment workflows
+- [ ] Contribute to open-source software and analytics projects
+
+</details>
+
+---
+
+## Contact
+
+- **Email:** [chiraggoyal985@gmail.com](mailto:chiraggoyal985@gmail.com)
+- **GitHub:** [https://github.com/ChiragGoyall-17](https://github.com/ChiragGoyall-17)
